@@ -33,6 +33,8 @@ Api trace needs frame delimiters such as EndScene to be defined.
 It also needs d3dreplay to be fixed for the crashes it experiences while replaying.
 Some of the ddraw calls should also be set to verbose
 
+Running `apitrace dump` will result in a very large number of calls being output to the terminal but they will be the original ddraw commands in order.
+
 ### Renderdoc
 Renderdoc is currently very far behind on api trace to capture and replay.
 It has support for trampolining off of d3d9 and d3d8 functions but do not support replaying.
