@@ -1,0 +1,18 @@
+Since Black & White for windows uses DirectDraw 7, most frame debuggers don't support capturing frames
+As of this writing (2019-11-13) this is the state of support:
+* Nvidia Nsight Supports OpenGL, Vulkan, D3D11 and D3D12.
+* RenderDoc Supports OpenGL, Vulkan, D3D11 and D3D12.
+* Api-trace Supports ddraw7, Direct3D8, Direct3D9, Direct3D10, Direct3D11, Direct3D12, OpenGL, but support for ddraw7 is buggy. It doesn't know when a frame ends (EndScene?). And it crashes during replays.
+
+There are many implementations of ddraw.dll with different backends. We found that the wine OpenGL implementation is the most stable one. A version cross-compiled for windows is available on https://fdossena.com/?p=wined3d/index.frag and best working one is the latest, pre-vulkan.
+
+According to the README wine ddraw requires runblack.exe to be patched:
+* Copy wined3d.dll and ddraw.dll to the directory of runblack.exe
+* Rename ddraw.dll to something with the same amount of letters such as wdraw.dll
+* Using a hex editor, replace "DDRAW.dll" with "wdraw.dll" in runblack.exe
+
+Capturing a frame:
+As of this writing, api-trace and renderdoc cannot capture frames. Nvidia's Nsight is able as long as it has the correct settings.
+In Additional Options for OpenGL, the Frame Delimiter must be set to Flush.
+
+![image](https://user-images.githubusercontent.com/1013356/68756151-f00bd100-0609-11ea-940d-3d658d52cb88.png)
