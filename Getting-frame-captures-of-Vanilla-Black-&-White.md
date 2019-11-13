@@ -23,7 +23,7 @@ In Additional Options for OpenGL, the Frame Delimiter must be set to Flush.
 
 ## More
 Nsight using wine ddraw is the easiest way of getting a capture but it is imperfect.
-Since ddraw is not the original implementation, there is lot of information lost.
+Since ddraw is not the original implementation, there is lot of information lost. While debugging a frame, a lot of OpenGL specific calls can be seen which weren't the intention of the original developers. There are also strange artifacts such as geometry appearing with vertices pre-multiplied with matrices.
 
 A more perfect solution would be to capture using renderdoc or apitrace which are both open source.
 This would require some patching on the side of these applications.
