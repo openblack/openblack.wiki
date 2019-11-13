@@ -20,3 +20,20 @@ As of this writing, api-trace and renderdoc cannot capture frames. Nvidia's Nsig
 In Additional Options for OpenGL, the Frame Delimiter must be set to Flush.
 
 ![image](https://user-images.githubusercontent.com/1013356/68756151-f00bd100-0609-11ea-940d-3d658d52cb88.png)
+
+## More
+Nsight using wine ddraw is the easiest way of getting a capture but it is imperfect.
+Since ddraw is not the original implementation, there is lot of information lost.
+
+A more perfect solution would be to capture using renderdoc or apitrace which are both open source.
+This would require some patching on the side of these applications.
+
+### Apitrace
+Api trace needs frame delimiters such as EndScene to be defined.
+It also needs d3dreplay to be fixed for the crashes it experiences while replaying.
+Some of the ddraw calls should also be set to verbose
+
+### Renderdoc
+Renderdoc is currently very far behind on api trace to capture and replay.
+It has support for trampolining off of d3d9 and d3d8 functions but do not support replaying.
+Therefore, it would need hooking into ddraw7 and replaying functionality to be added.
