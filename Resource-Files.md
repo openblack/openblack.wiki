@@ -14,7 +14,7 @@ This page catalogues all the file types which come from a copy of Black & White
 | DONE    | Data/Landscape/Multi_Player/MPM_2P_1.lnd | [[Land-Island-(.lnd)]] | Terrain for the 2-player skirmish map |
 | DONE    | Data/Landscape/Multi_Player/MPM_3P_1.lnd | [[Land-Island-(.lnd)]] | Terrain for the 3-player skirmish map |
 | DONE    | Data/Landscape/Multi_Player/MPM_4P_1.lnd | [[Land-Island-(.lnd)]] | Terrain for the 4-player skirmish map |
-| TODO    | Scripts/InfoScript2.txt | Little-endian UTF-16 Unicode text, with CRLF line terminators | Provides help text, used in translation |
+| TODO    | Scripts/InfoScript2.txt | Little-endian UTF-16 Unicode text, with CRLF line terminators | Provides help text, used in translation. Contains enum names |
 | TODO    | Scripts/Quests/challenge.chl | [[Challenge File (.chl)]] | |
 
 
