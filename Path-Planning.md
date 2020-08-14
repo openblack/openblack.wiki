@@ -1,6 +1,6 @@
 Path planning is relatively simple in B&W, it does not use any modern techniques and seems to rely on pre-computed paths and is performed in 2D.
 
-It is impossible to truely understand how path planning works without looking at the state machine. A move is done as a result of a state transition or a requirement for an action from a state.
+It is impossible to truely understand how path planning works without looking at the [[Villager State Machine]]. A move is done as a result of a state transition or a requirement for an action from a state.
 
 The following illustration shows how path planning is done. The footpath (in green) goes from the storage pit to the worship site and has 3 segments (4 nodes).
 
