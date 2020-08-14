@@ -40,6 +40,10 @@ Villagers can begin walking on a footpath at any node either forwards or backwar
 
 ![image](https://user-images.githubusercontent.com/1013356/90237216-39e94800-de24-11ea-9b6d-4cf6e42c3c73.png)
 
+When walking on a badly made footpath, the villager can walk though solid objects such as buildings. It is unclear if the same is true about mobile obstacles such as rocks.
+
+![image](https://user-images.githubusercontent.com/1013356/90244315-cdc11100-de30-11ea-921e-8ff83dd2f02e.png)
+
 It seems that villagers walking on footpaths do not know their final destination and if they cannot exit at any other node than an end node, this would support this. Villagers will exit at one end of the footpath and check their state machine final state or previous state to either issue another move without a footpath or they will perform the action they have assigned.
 
 ## Without footpath
