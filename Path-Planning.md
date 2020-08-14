@@ -22,6 +22,10 @@ Footpaths tend to link abodes to the storage pit and the storage pit to a worshi
 
 Footpaths generated during play connect more buildings to the storage pit than building generated through the map file such as custom skirmish maps. It is unclear if footpaths can be created via scripts.
 
+## Construction
+
+TODO: explain how a footpath is constructed
+
 # Villagers
 
 Villagers will walk up steep angles if there is no available footpath.
