@@ -20,6 +20,8 @@ They are not perfect and often generate longer paths than necessary. A villager 
 
 Footpaths tend to link abodes to the storage pit and the storage pit to a worship site. Storage pits far from the citadel do not create footpaths. Sometimes footpaths are created linking piles within the storage pit and the storage pit itself.
 
+Interrupting a footpath with an obstacle, such as placing a stone on the path, will generate other footpaths. These footpaths are cleaned-up when the obstacle is removed, though some still remain.
+
 Footpaths generated during play connect more buildings to the storage pit than building generated through the map file such as custom skirmish maps. It is unclear if footpaths can be created via scripts.
 
 ## Construction
