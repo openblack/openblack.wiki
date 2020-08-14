@@ -35,6 +35,7 @@ Villagers will walk up steep angles if there is no available footpath.
 Once the villager reaches a node of the footpath, it will continue to the next one (maintaining the forwards or backwards traversal).
 
 Villagers can begin walking on a footpath at any node either forwards or backwards. It is unclear if they can exit at a node other than the first or last: 
+
 ![image](https://user-images.githubusercontent.com/1013356/90237216-39e94800-de24-11ea-9b6d-4cf6e42c3c73.png)
 
 It seems that villagers walking on footpaths do not know their final destination and if they cannot exit at any other node than an end node, this would support this. Villagers will exit at one end of the footpath and check their state machine final state or previous state to either issue another move without a footpath or they will perform the action they have assigned.
