@@ -56,4 +56,13 @@ The primitives are:
 - `class MPFEFindGame : public DialogBoxBase {};`
 - `class MPFELogin : public DialogBoxBase {};`
 
-
+### `DialogBoxBase` virtual function table
+- `void __thiscall Init(uint32_t, uint32_t, void (*)(int, SetupBox*, SetupControl*, int, int));`
+- `void __thiscall Destroy()`
+- `InitSubDialog`
+- `void __thiscall Show()`
+- `CloseNotification`
+- `bool __thiscall WantsKeyControl()`
+- `bool __thiscall WantsMouseControl();`
+- `bool __thiscall CanESCOut();`
+- `void __thiscall InitControls()`
