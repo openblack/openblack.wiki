@@ -1,13 +1,14 @@
 The primitives are:
 ## Setup Controls
 - `class SetupControl {};`
-- `class SetupButton : public SetupControl {};`
 - `class SetupSlider : public SetupControl {};`
 - `class SetupEdit : public SetupControl {};`
 - `class SetupStaticText : public SetupControl {};`
 - `class SetupStaticTextNoHit : public SetupStaticText {};`
 - `class SetupList : public SetupControl {};`
 - `class SetupMultiList : public SetupList {};`
+- `class SetupButton : public SetupControl {};`
+- `class SetupHLineGraph : public SetupButton {};`
 - `class SetupBigButton : public SetupButton {};`
 - `class SetupTabButton : public SetupButton {};`
 - `class SetupPictureButton : public SetupButton {};`
