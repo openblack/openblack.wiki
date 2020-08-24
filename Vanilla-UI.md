@@ -11,9 +11,8 @@ The primitives are:
 - `class SetupHLineGraph : public SetupButton {};`
 - `class SetupBigButton : public SetupButton {};`
 - `class SetupTabButton : public SetupButton {};`
-- `class SetupPictureButton : public SetupButton {};`
+- `class SetupPicture : public SetupButton {};`
 - `class SetupCheckBox : public SetupButton {};`
-- `class SetupHLineGraph : public SetupButton {};`
 - `class SetupColourPicker : public SetupButton {};`
 - `class SetupMP3Button : public SetupButton {};`
 - `class SetupVBarGraph : public SetupButton {};`
@@ -33,6 +32,26 @@ The primitives are:
 - `KeyDown`
 - `Char`
 - `bool __thiscall dtor(bool param_1);`
+
+| Virtual table address | win 1.41 |
+|-----------------------|----------|
+| SetupControl          | 008ab27c |
+| SetupSlider           | 008ab2ec |
+| SetupEdit             | 008ab3a0 |
+| SetupStaticText       | 008ab5c0 |
+| SetupStaticTextNoHit  | 00900098 |
+| SetupList             | 008ab324 |
+| SetupMultiList        | 008ab364 |
+| SetupButton           | 008ab2b4 |
+| SetupHLineGraph       | 008ab424 |
+| SetupBigButton        | 008ab3e0 |
+| SetupTabButton        | 008ab4d0 |
+| SetupPicture          | 008ab518 |
+| SetupCheckBox         | 008ab588 |
+| SetupColourPicker     | 008ab550 |
+| SetupMP3Button        | 00900060 |
+| SetupVBarGraph        | 008ab480 |
+| SetupHSBarGraph       | 008ffee4 |
 
 ## Dialog Boxes
 - `class DialogBoxBase {};`
