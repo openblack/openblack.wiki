@@ -19,6 +19,21 @@ The primitives are:
 - `class SetupVBarGraph : public SetupButton {};`
 - `class SetupHSBarGraph : public SetupVBarGraph {};`
 
+### `SetupControl` virtual function table
+- `void __thiscall SetToolTipUl(uint32_t tooltip_id);`
+- `void __thiscall SetToolTipPw(const wchar_t* tooltip);`
+- `void __thiscall Hide(bool hidden);`
+- `void __thiscall SetFocus(bool focus);`
+- `bool __thiscall HitTest(int x, int y);`
+- `Draw`
+- `Drag`
+- `MouseDown`
+- `MouseUp`
+- `Click`
+- `KeyDown`
+- `Char`
+- `bool __thiscall dtor(bool param_1);`
+
 ## Dialog Boxes
 - `class DialogBoxBase {};`
 - `class DialogBoxOptions : public DialogBoxBase {};`
