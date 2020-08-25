@@ -25,7 +25,7 @@ The primitives are:
 - `void __thiscall SetFocus(bool focus);`
 - `bool __thiscall HitTest(int x, int y);`
 - `Draw`
-- `Drag`
+- `void __thiscall Drag(int x, int y);`
 - `MouseDown`
 - `MouseUp`
 - `Click`
