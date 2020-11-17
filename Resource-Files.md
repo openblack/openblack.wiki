@@ -4,6 +4,12 @@ This page catalogues all the file types which come from a copy of Black & White
 
 | support | path | type | function | 
 |---------|------|------|----------|
+| PARTIAL | Data/j0.met                              | [[Font-Meta-(.met)]]   | Meta file for [Ocean Sans MM](https://www.myfonts.com/fonts/adobe/ocean-sans-mm/) |
+| PARTIAL | Data/j0.fnt                              | [[Font-(.fnt)]]        | Font file for [Ocean Sans MM](https://www.myfonts.com/fonts/adobe/ocean-sans-mm/) |
+| PARTIAL | Data/f1.met                              | [[Font-Meta-(.met)]]   | Meta file for [Footlight MT](https://docs.microsoft.com/en-us/typography/font-list/footlight-mt) |
+| PARTIAL | Data/f1.fnt                              | [[Font-(.fnt)]]        | Font file for [Footlight MT](https://docs.microsoft.com/en-us/typography/font-list/footlight-mt) |
+| PARTIAL | Data/f3.met                              | [[Font-Meta-(.met)]]   | Meta file for [Orange LET](https://www.wfonts.com/font/orange-let) |
+| PARTIAL | Data/f3.fnt                              | [[Font-(.fnt)]]        | Font file for [Orange LET](https://www.wfonts.com/font/orange-let) |
 | PARTIAL | Data/Landscape/dance.lnd                 | [[Land-Island-(.lnd)]] | |
 | DONE    | Data/Landscape/Land1.lnd                 | [[Land-Island-(.lnd)]] | Terrain for level 1 |
 | DONE    | Data/Landscape/Land2.lnd                 | [[Land-Island-(.lnd)]] | Terrain for level 2 |
