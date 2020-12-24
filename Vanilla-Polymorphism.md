@@ -2,12 +2,15 @@
 
 ## Inheritance Tree
 * GameThing
+    * BuildingSite
     * GameThingWithPos
         * Container
             * Citadel
             * Flock
             * Town
-        * PlannedMultiMapFixed (?)
+        * PlannedMultiMapFixed
+            * PlannedCitadelPart
+                * PlannedCreaturePen
         * Mist
         * Object
             * Mobile
@@ -21,3 +24,15 @@
             * Fixed
                 * SingleMapFixed
                 * MultiMapFixed
+                    * Abode
+                        * Field
+                        * StoragePit
+                        * TownCentre
+                        * Workshop
+                    * CitadelPart
+                        * CitadelHeart
+                        * CreaturePen
+                        * WorshipSite
+                    * FishFarm
+                    * TotemStatue
+                    * WorshipSpell
