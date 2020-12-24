@@ -21,6 +21,38 @@
                                 * PileFood
                                 * PileWood
                 * MobileWallHug
+                    * Living
+                        * Animal
+                            * Cow
+                                * Goat
+                                * Horse
+                                    * PieceHorse
+                                * Pig
+                                    * PiecePig
+                                * Sheep
+                                    * PieceSheep
+                                * Tortoise
+                                    * PieceTortoise
+                                * Zebra
+                            * Dove
+                                * Bat
+                                * Crow
+                                * Pidgeon
+                                * Seagull
+                                * SpellDove
+                                    * SpellBat
+                                * Swallow
+                                * Vulture
+                            * Lion
+                                * Leopard
+                                * PieceLion
+                                * SpellWolf
+                                * Tiger
+                                * Wolf
+                                    * PieceWolf
+                            * PieceVillager
+                        * Villager
+                            * SpecialVillager
             * Fixed
                 * SingleMapFixed
                 * MultiMapFixed
@@ -33,6 +65,8 @@
                         * CitadelHeart
                         * CreaturePen
                         * WorshipSite
+                    * Feature
+                        * AnimatedStatic
                     * FishFarm
                     * TotemStatue
                     * WorshipSpell
