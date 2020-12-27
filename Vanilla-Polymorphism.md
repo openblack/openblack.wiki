@@ -55,6 +55,7 @@
                             * SpecialVillager
             * Fixed
                 * SingleMapFixed
+                    * Tree
                 * MultiMapFixed
                     * Abode
                         * Field
