@@ -56,12 +56,14 @@
             * Fixed
                 * SingleMapFixed
                     * Tree
+                        * MagicTree
                 * MultiMapFixed
                     * Abode
                         * Field
                         * StoragePit
                         * TownCentre
                         * Workshop
+                    * BigForest
                     * CitadelPart
                         * CitadelHeart
                         * CreaturePen
