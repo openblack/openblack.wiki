@@ -51,6 +51,7 @@
                                 * Wolf
                                     * PieceWolf
                             * PieceVillager
+                        * Creature
                         * Villager
                             * SpecialVillager
             * Fixed
