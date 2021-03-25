@@ -50,5 +50,5 @@ print(data.decode())
 
 In bash:
 ```bash
-$ dd if=SF_Wood_txt.zzz bs=4096 skip=4 iflag=skip_bytes | $ zlib-flate -uncompress
+$ dd if=SF_Wood_txt.zzz bs=4096 skip=4 iflag=skip_bytes | zlib-flate -uncompress
 ```
