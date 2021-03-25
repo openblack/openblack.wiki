@@ -41,8 +41,8 @@ In python:
 import zlib
 
 with open("SF_Wood_txt.zzz", "rb") as f:
-  f.seek(4) # file size
-  zlib_data = f.read()
+  size = int.from_bytes(f.read(4), byteorder='little')
+  zlib_data = f.read(size)
 
 data = zlib.decompress(zlib_data)
 print(data.decode())
