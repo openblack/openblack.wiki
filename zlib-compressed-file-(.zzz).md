@@ -35,3 +35,20 @@ void decompress_file(FILE* compressedFile)
 	return code;
 }
 ```
+
+In python:
+```python
+import zlib
+
+with open("SF_Wood_txt.zzz", "rb") as f:
+  f.seek(4) # file size
+  zlib_data = f.read()
+
+data = zlib.decompress(zlib_data)
+print(data.decode())
+```
+
+In bash:
+```bash
+$ dd if=SF_Wood_txt.zzz bs=4096 skip=4 iflag=skip_bytes | $ zlib-flate -uncompress
+```
