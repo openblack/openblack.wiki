@@ -63,7 +63,7 @@ The configurations for the different modes are as follows:
 | Textured Chroma Alpha	                        | TRUE	| Src Alpha | 1 - Src Alpha | TRUE  | TRUE  | Material, Global Alpha, Global Color | 4   |
 | Textured Chroma Alpha (NZ)             	| TRUE	| Src Alpha | 1 - Src Alpha | TRUE  | FALSE | Material, Global Alpha               | 4   |
 | Alpha Textured Alpha Additive	                | TRUE	| Src Alpha | One           | FALSE | TRUE  | N/A                                  | 4   |
-| Alpha Textured Alpha Additive              	| TRUE	| Src Alpha | One           | FALSE | FALSE | N/A                                  | 4   |
+| Alpha Textured Alpha Additive (NZ)           	| TRUE	| Src Alpha | One           | FALSE | FALSE | N/A                                  | 4   |
 | Alpha Textured Alpha Additive Chroma	        | TRUE	| Src Alpha | One           | TRUE  | TRUE  | Material, Global Alpha               | 4   |
 | Alpha Textured Alpha Additive Chroma (NZ)	| TRUE	| Src Alpha | One           | TRUE  | FALSE | Material, Global Alpha               | 4   |
 
