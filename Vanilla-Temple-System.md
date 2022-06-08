@@ -1,6 +1,14 @@
 Each room has its own class. 
 
-### Temple Room
+There are 6 rooms.
+* CreatureRoom
+* CreditsRoom
+* SaveGameRoom
+* ChallengeRoom
+
+
+### TempleRoom
+Likely a parent class to all other rooms.
 ```c++
 TempleRoom::.OnEnterRoom(void);
 TempleRoom::.OnClearMap(void);
@@ -37,3 +45,151 @@ TempleRoom::.SubstituteText(wchar_t *, wchar_t *, wchar_t *);
 TempleRoom::.SubstituteInteger(wchar_t *, wchar_t *, unsigned long);
 TempleRoom::.AddText(wchar_t *, unsigned long, unsigned long);
 TempleRoom::.AddRawText(wchar_t *, wchar_t *);
+```
+
+### Temple
+Global Temple state for the player is managed here. 
+```c++
+Temple::.StartTempleScript(char *);
+Temple::.ProcessGameTurn(void);
+Temple::.StartScript(unsigned long);
+mangled.txt:47: Unexpected character after namespace count "C". Expected "_".
+.CalculateTooltipsInsideCitadel__6TempleFPQ210ControlMap16BINDABLE_ACTIONSPUlP8KEYALIGN
+Temple::.SetCameraToLookAtSubMesh(unsigned long, float, float, float)
+Temple::.GetNumberOfCompletedChallenges(void)
+Temple::.GetNumberOfChallenges(void)
+Temple::.UpdateChallenge(SnapShotData &, unsigned long, void * *, VMType *, int)
+mangled.txt:52: Unexpected character after namespace count "C". Expected "_".
+.DoAction__6TempleFQ210ControlMap16BINDABLE_ACTIONS
+Temple::.ProcessKey(LH_KEY, unsigned short)
+Temple::.ProcessMouse(LHCoord, INTERFACE_MESSAGE_TYPES)
+Temple::.SetSelectedRoom(TempleRoomsEnum)
+Temple::.Draw(void)
+Temple::.UpdateFade(void)
+Temple::.Update(void)
+Temple::.GoToRoom(TempleRoomsEnum)
+Temple::.CloseEngine(void)
+Temple::.InitEngine(TempleRoomsEnum, int, int)
+mangled.txt:62: Unknown modifier: "d".
+.__dt__6TempleFv
+mangled.txt:63: Unknown modifier: "c".
+.__ct__6TempleFv
+static Temple::.init(char * *);
+```
+
+### CreatureRoom
+```c++
+CreatureRoom::.ProcessScreenShot(void)
+CreatureRoom::.Clear(void)
+CreatureRoom::.TakeScreenShot(unsigned char, wchar_t *)
+CreatureRoom::.MakeMagicScrollText(int)
+CreatureRoom::.MakePersonalityScrollText(int)
+CreatureRoom::.MakeActionsLearntScrollText(int)
+CreatureRoom::.MakeCreatureScrollText(int)
+CreatureRoom::.GetIconMesh(int)
+mangled.txt:9: Unknown modifier: "c".
+.__ct__12CreatureRoomFv
+mangled.txt:10: Unknown modifier: "s".
+.__sinit_CreatureRoom_cpp
+CreatureRoomCamera::.CalcPosFoc(LHPoint *, LHPoint *, InnerRoom *)
+CreatureRoomCamera::.FocusOnGroup(InnerRoom *, int)
+mangled.txt:13: Unknown modifier: "s".
+.__sinit_CreatureRoomCamera_cpp
+```
+
+### CreditsRoom
+```c++
+CreditsRoom::.HasDidYouKnowBeenSeen(unsigned long, DYK_CATEGORY)
+MultiplayerDatabase::.DecodeCreditsString(float *, char * *, int)
+CreditsRoom::.Clear(void)
+CreditsRoom::.DYKLoad(GameOSFile &)
+CreditsRoom::.DYKSave(GameOSFile &)
+CreditsRoom::.AddDidYouKnow(unsigned long, DYK_CATEGORY)
+CreditsRoom::.MakeHistoryText(int)
+CreditsRoom::.MakeMiscText(int)
+CreditsRoom::.MakeMiraclesText(int)
+CreditsRoom::.MakeVillageLifeText(int)
+CreditsRoom::.MakeCreatureText(int)
+CreditsRoom::.MakeNavigationText(int)
+CreditsRoom::.MakeCreditsText(int)
+mangled.txt:14: Unknown modifier: "c".
+.__ct__11CreditsRoomFv
+```
+
+### SaveGameRoom
+```c++
+SaveGameRoom::.HasPictureIndexGotAChallenge(unsigned long)
+SaveGameRoom::.Clear(void)
+SaveGameRoom::.DeleteGame(void)
+SaveGameRoom::.InstantLoadGame(long)
+SaveGameRoom::.LoadGame(void)
+SaveGameRoom::.InstantSaveGame(long)
+SaveGameRoom::.SaveGame(void)
+SaveGameRoom::.ComfirmForDeleteGame(void)
+SaveGameRoom::.ComfirmForSaveGame(void)
+SaveGameRoom::.ComfirmForLoadGame(void)
+SaveGameRoom::.LoadGameInfo(char *, TempleSaveGame *, long)
+SaveGameRoom::.SaveGameInfo(char *, TempleSaveGame *)
+SaveGameRoom::.DestroyPictureTextures(void)
+SaveGameRoom::.InitPictureTextures(void)
+SaveGameRoom::.FindPictureAndUVLoRes(unsigned long, float &, float &, float &, float &, char *)
+SaveGameRoom::.MakeHiResPicture(unsigned long)
+SaveGameRoom::.FindPictureAndUVHiRes(unsigned long, float &, float &, float &, float &, char *)
+SaveGameRoom::.CopyTemporarySavePictureToProperSavePicture(unsigned long)
+SaveGameRoom::.CreateSaveGameFiles(char *)
+SaveGameRoom::.MakeScrollText(int)
+SaveGameRoom::.SaveGameDeleteButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameDeleteButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameLoadButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameLoadButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameSaveButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameSaveButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGamePictureGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGamePictureSet(CallbackData &, unsigned long)
+SaveGameRoom::.FindTextureFilenameTemporaryWithPath(char *)
+SaveGameRoom::.FindTextureFilenameLoResWithPath(char *, unsigned long)
+SaveGameRoom::.FindTextureFilenameHiResWithPath(char *, unsigned long)
+mangled.txt:32: Unknown modifier: "c".
+.__ct__12SaveGameRoomFv
+mangled.txt:33: Unknown modifier: "s".
+.__sinit_SaveGameRoom_cpp
+```
+
+### ChallengeRoom
+```c++
+SaveGameRoom::.HasPictureIndexGotAChallenge(unsigned long)
+SaveGameRoom::.Clear(void)
+SaveGameRoom::.DeleteGame(void)
+SaveGameRoom::.InstantLoadGame(long)
+SaveGameRoom::.LoadGame(void)
+SaveGameRoom::.InstantSaveGame(long)
+SaveGameRoom::.SaveGame(void)
+SaveGameRoom::.ComfirmForDeleteGame(void)
+SaveGameRoom::.ComfirmForSaveGame(void)
+SaveGameRoom::.ComfirmForLoadGame(void)
+SaveGameRoom::.LoadGameInfo(char *, TempleSaveGame *, long)
+SaveGameRoom::.SaveGameInfo(char *, TempleSaveGame *)
+SaveGameRoom::.DestroyPictureTextures(void)
+SaveGameRoom::.InitPictureTextures(void)
+SaveGameRoom::.FindPictureAndUVLoRes(unsigned long, float &, float &, float &, float &, char *)
+SaveGameRoom::.MakeHiResPicture(unsigned long)
+SaveGameRoom::.FindPictureAndUVHiRes(unsigned long, float &, float &, float &, float &, char *)
+SaveGameRoom::.CopyTemporarySavePictureToProperSavePicture(unsigned long)
+SaveGameRoom::.CreateSaveGameFiles(char *)
+SaveGameRoom::.MakeScrollText(int)
+SaveGameRoom::.SaveGameDeleteButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameDeleteButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameLoadButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameLoadButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameSaveButtonGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGameSaveButtonSet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGamePictureGet(CallbackData &, unsigned long)
+SaveGameRoom::.SaveGamePictureSet(CallbackData &, unsigned long)
+SaveGameRoom::.FindTextureFilenameTemporaryWithPath(char *)
+SaveGameRoom::.FindTextureFilenameLoResWithPath(char *, unsigned long)
+SaveGameRoom::.FindTextureFilenameHiResWithPath(char *, unsigned long)
+mangled.txt:32: Unknown modifier: "c".
+.__ct__12SaveGameRoomFv
+mangled.txt:33: Unknown modifier: "s".
+.__sinit_SaveGameRoom_cpp
+```
