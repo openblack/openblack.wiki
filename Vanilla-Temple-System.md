@@ -81,6 +81,8 @@ static Temple::.init(char * *);
 ```
 
 ### CreatureRoom
+![image](https://user-images.githubusercontent.com/32263167/172728580-bab926c3-4c5d-4e14-87dd-a62bb33bff0b.png)
+
 ```c++
 CreatureRoom::.ProcessScreenShot(void)
 CreatureRoom::.Clear(void)
@@ -101,6 +103,8 @@ mangled.txt:13: Unknown modifier: "s".
 ```
 
 ### CreditsRoom
+![image](https://user-images.githubusercontent.com/32263167/172728641-c01ef242-4320-40d5-b7cb-2701d5c25478.png)
+
 ```c++
 CreditsRoom::.HasDidYouKnowBeenSeen(unsigned long, DYK_CATEGORY)
 MultiplayerDatabase::.DecodeCreditsString(float *, char * *, int)
@@ -120,6 +124,8 @@ mangled.txt:14: Unknown modifier: "c".
 ```
 
 ### SaveGameRoom
+![image](https://user-images.githubusercontent.com/32263167/172728684-b58635c9-48a9-456c-b9f0-81778c3969f8.png)
+
 ```c++
 SaveGameRoom::.HasPictureIndexGotAChallenge(unsigned long)
 SaveGameRoom::.Clear(void)
@@ -159,6 +165,8 @@ mangled.txt:33: Unknown modifier: "s".
 ```
 
 ### ChallengeRoom
+![image](https://user-images.githubusercontent.com/32263167/172728779-bef7dbb9-05d0-45d0-bc6d-d0702206e600.png)
+
 ```c++
 SaveGameRoom::.HasPictureIndexGotAChallenge(unsigned long)
 SaveGameRoom::.Clear(void)
@@ -198,6 +206,8 @@ mangled.txt:33: Unknown modifier: "s".
 ```
 
 ### WorldRoom
+![image](https://user-images.githubusercontent.com/32263167/172728812-2e3a7b51-395e-499c-a05e-24d7ff15a028.png)
+
 ```c++
 WorldRoom::.LoadButtonConfig(GameOSFile &)
 WorldRoom::.SaveButtonConfig(GameOSFile &)
@@ -218,6 +228,8 @@ mangled.txt:14: Unknown modifier: "s".
 ```
 
 ### InnerRoom
+![image](https://user-images.githubusercontent.com/32263167/172728855-b0e018d2-29e2-4a72-b64b-999899a70c9b.png)
+
 ```c++
 InnerCamera::.Update(InnerRoom *, float, int, int, LHCoord const &, bool)
 InnerCamera::.UpdateState(InnerRoom *, float, int, int, LHCoord const &, bool)
@@ -241,6 +253,8 @@ InnerRoom::.UpdateDoorState(float)
 ```
 
 ### GameOptionsRoom
+![image](https://user-images.githubusercontent.com/32263167/172728883-c674a286-c8e9-4fa0-8ee0-bf59bbe9db29.png)
+
 ```c++
 mangled.txt:1: Unknown modifier: "c".
 .__ct__15GameOptionsRoomFv
