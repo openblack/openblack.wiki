@@ -1,11 +1,12 @@
 Each room has its own class. 
 
-There are 6 rooms.
+There are 6 rooms. The temple center room is managed via two classes, WorldRoom and InnerRoom.
 * CreatureRoom (Creature Cave)
 * CreditsRoom (Library)
 * SaveGameRoom
 * ChallengeRoom
-* WorldRoom (inner temple floor)
+* GameOptionsRoom
+* WorldRoom (inner temple floor with the game map visible)
 * InnerRoom (inner temple walls, doors, ceiling)
 
 
@@ -237,4 +238,10 @@ InnerRoom::.FastCloseDoor(void)
 InnerRoom::.OpenDoor(int, float, float)
 InnerRoom::.SetDoorMatrices(void)
 InnerRoom::.UpdateDoorState(float)
+```
+
+### GameOptionsRoom
+```c++
+mangled.txt:1: Unknown modifier: "c".
+.__ct__15GameOptionsRoomFv
 ```
