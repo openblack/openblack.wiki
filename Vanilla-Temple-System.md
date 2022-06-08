@@ -5,10 +5,11 @@ There are 6 rooms.
 * CreditsRoom
 * SaveGameRoom
 * ChallengeRoom
+* WorldRoom
 
 
 ### TempleRoom
-Likely a parent class to all other rooms.
+A parent class to all other rooms.
 ```c++
 TempleRoom::.OnEnterRoom(void);
 TempleRoom::.OnClearMap(void);
@@ -192,4 +193,47 @@ mangled.txt:32: Unknown modifier: "c".
 .__ct__12SaveGameRoomFv
 mangled.txt:33: Unknown modifier: "s".
 .__sinit_SaveGameRoom_cpp
+```
+
+### WorldRoom
+```c++
+WorldRoom::.LoadButtonConfig(GameOSFile &)
+WorldRoom::.SaveButtonConfig(GameOSFile &)
+WorldRoom::.MakeScrollText(int)
+WorldRoom::.DrawChallenges(bool)
+WorldRoom::.DestroyWorldMapSpells(void)
+WorldRoom::.DrawWorldMapSpells(void)
+WorldRoom::.CreateWorldMapSpells(void)
+.SpellPosToWorldRoomPos(MapCoords &, LHMatrix *, float *)
+WorldRoom::.DestroyWorldMapColours(void)
+WorldRoom::.CreateWorldMapColours(void)
+WorldRoom::.DrawCreature(bool)
+WorldRoom::.DrawCitadel(bool)
+mangled.txt:13: Unknown modifier: "c".
+.__ct__9WorldRoomFv
+mangled.txt:14: Unknown modifier: "s".
+.__sinit_WorldRoom_cpp
+```
+
+### InnerRoom
+```c++
+InnerCamera::.Update(InnerRoom *, float, int, int, LHCoord const &, bool)
+InnerCamera::.UpdateState(InnerRoom *, float, int, int, LHCoord const &, bool)
+InnerCamera::.UpdateMain(InnerRoom *, float, int, int, LHCoord const &, bool)
+InnerCamera::.RayCast(int, int, InnerRoom *, float *, float *, float *, bool *, LHPoint *)
+InnerRoom::.DrawGlow(bool)
+InnerRoom::.DrawFloor(int)
+InnerRoom::.Draw(bool, SubMeshDrawData *, int)
+InnerRoom::.CloseMesh(void)
+InnerRoom::.InitMesh(LHPoint const &, char *, char *)
+InnerRoom::.CloseLights(void)
+InnerRoom::.InitLights(char *)
+mangled.txt:15: Unknown modifier: "d".
+.__dt__9InnerRoomFv
+mangled.txt:16: Unknown modifier: "c".
+.__ct__9InnerRoomFv
+InnerRoom::.FastCloseDoor(void)
+InnerRoom::.OpenDoor(int, float, float)
+InnerRoom::.SetDoorMatrices(void)
+InnerRoom::.UpdateDoorState(float)
 ```
