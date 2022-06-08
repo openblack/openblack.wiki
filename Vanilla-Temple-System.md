@@ -1,11 +1,12 @@
 Each room has its own class. 
 
 There are 6 rooms.
-* CreatureRoom
-* CreditsRoom
+* CreatureRoom (Creature Cave)
+* CreditsRoom (Library)
 * SaveGameRoom
 * ChallengeRoom
-* WorldRoom
+* WorldRoom (inner temple floor)
+* InnerRoom (inner temple walls, doors, ceiling)
 
 
 ### TempleRoom
