@@ -19,6 +19,8 @@ According to the README wine ddraw requires runblack.exe to be patched:
 As of this writing, api-trace and renderdoc cannot capture frames. Nvidia's Nsight is able as long as it has the correct settings.
 In Additional Options for OpenGL, the Frame Delimiter must be set to Flush.
 
+Nsight 2022.3 no longer support 32 bit applications so get 2021.1
+
 ![image](https://user-images.githubusercontent.com/1013356/68756151-f00bd100-0609-11ea-940d-3d658d52cb88.png)
 
 ## More
