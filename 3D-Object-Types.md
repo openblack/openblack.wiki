@@ -28,4 +28,4 @@ The following and their subclasses are `MORPHABLE` meshes. Meaning they deform w
 * `PhysicalShield` (not magic)
 * `TownCentre`
 
-Default `Objects` and `MagicShield` have a more complex way of determining but I believe they're either `STATIC` or `ANIMATED`.
+Default `Object` and `MagicShield` have a more complex way of determining but it's probably either `STATIC` or `ANIMATED`.
