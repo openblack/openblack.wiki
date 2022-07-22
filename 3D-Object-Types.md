@@ -9,23 +9,23 @@ enum LH3DObject::ObjectType : uint32_t {
   SMOKE     = 4,  // LH3DSpriteObject : LH3DObject
   FIRE_00   = 5,  // LH3DSpriteObject : LH3DObject
   FIRE_35   = 6,  // LH3DSpriteObject : LH3DObject
-  MIST      = 7,  // LH3DSpriteObject : LH3DObject
-  CITADEL   = 8,  // LH3DMist : LH3DStaticObject : LH3DMeshedObject : LH3DObject
+  MIST      = 7,  // LH3DMist : LH3DStaticObject : LH3DMeshedObject : LH3DObject
+  CITADEL   = 8,  // LH3DCitadel : LH3DStaticMorphableObject : LH3DStaticObject : LH3DMeshedObject : LH3DObject
 };
 ```
 
-The following and their subclasses are morphable meshes. Meaning they deform with the terrain height map (Based on `Get3DType` virtual functions):
-* BigForest
-* Graveyard
-* PileFood (not wood)
-* StoragePit
-* Wonder (depends on tribe type but defaults to morphable)
-* Workshop
-* CitadelHeart(subclass of morphable)
-* CitadelPart
-* Creche
-* Football
-* PhysicalShield (not magic)
-* TownCentre
+The following and their subclasses are `MORPHABLE` meshes. Meaning they deform with the terrain height map (Based on `Get3DType` virtual functions):
+* `BigForest`
+* `Graveyard`
+* `PileFood` (not wood)
+* `StoragePit`
+* `Wonder` (depends on tribe type but defaults to morphable)
+* `Workshop`
+* `CitadelHeart`(`LH3DCitadel` being a subclass of `LH3DStaticMorphableObject`)
+* `CitadelPart`
+* `Creche`
+* `Football`
+* `PhysicalShield` (not magic)
+* `TownCentre`
 
-Default Objects and magic shield have a more complex way of determining but I believe they're either static or animated
+Default `Objects` and `MagicShield` have a more complex way of determining but I believe they're either `STATIC` or `ANIMATED`.
