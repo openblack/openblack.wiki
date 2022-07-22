@@ -14,11 +14,11 @@ enum LH3DObject::ObjectType : uint32_t {
 };
 ```
 
-The following and their subclasses are `MORPHABLE` meshes. Meaning they deform with the terrain height map (Based on `Get3DType` virtual functions):
+The following and their subclasses are `MORPHABLE` meshes. Meaning they deform with the terrain height map (Based on `Get3DType` virtual functions and `LH3DObject::Create`):
 * `BigForest`
 * `Graveyard`
 * `PileFood` (not wood)
-* `StoragePit`
+* `StoragePit` x2
 * `Wonder` (depends on tribe type but defaults to morphable)
 * `Workshop`
 * `CitadelHeart`(`LH3DCitadel` being a subclass of `LH3DStaticMorphableObject`)
@@ -27,5 +27,6 @@ The following and their subclasses are `MORPHABLE` meshes. Meaning they deform w
 * `Football`
 * `PhysicalShield` (not magic)
 * `TownCentre`
+* `Field`
 
 Default `Object` and `MagicShield` have a more complex way of determining but it's probably either `STATIC` or `ANIMATED`.
