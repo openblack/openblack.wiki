@@ -18,8 +18,13 @@ The following and their subclasses are `MORPHABLE` meshes. Meaning they deform w
 * `BigForest`
 * `Graveyard`
 * `PileFood` (not wood)
-* `StoragePit` x2
-* `Wonder` (depends on tribe type but defaults to morphable)
+* `StoragePit`
+* `Wonder` if the tribe is:
+    * CELTIC 
+    * JAPANESE
+    * INDIAN
+    * NORSE
+    * TIBETAN
 * `Workshop`
 * `CitadelHeart`(`LH3DCitadel` being a subclass of `LH3DStaticMorphableObject`)
 * `CitadelPart`
